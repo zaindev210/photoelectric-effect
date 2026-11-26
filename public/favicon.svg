@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+
+    
+    <linearGradient id="plateTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#cbd5e1" />
+      <stop offset="50%" stop-color="#94a3b8" />
+      <stop offset="100%" stop-color="#64748b" />
+    </linearGradient>
+    <linearGradient id="plateEdge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#334155" />
+      <stop offset="50%" stop-color="#475569" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+
+    
+    <radialGradient id="photonOrb" cx="40%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#fef08a" />
+      <stop offset="55%" stop-color="#facc15" />
+      <stop offset="100%" stop-color="#d97706" />
+    </radialGradient>
+    <linearGradient id="photonRay" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fde047" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+
+    
+    <radialGradient id="impactGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="35%" stop-color="#bae6fd" stop-opacity="0.9" />
+      <stop offset="70%" stop-color="#a855f7" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <radialGradient id="electronOrb" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#e0f2fe" />
+      <stop offset="50%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#1d4ed8" />
+    </radialGradient>
+    <linearGradient id="beamGrad" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.85" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect width="128" height="128" rx="28" fill="url(#bgGrad)" />
+
+  
+  <path d="M16 95 L28 77 Q31 74 36 74 L92 74 Q97 74 100 77 L112 95 Z" fill="url(#plateTop)" stroke="#334155" stroke-width="2" />
+  <path d="M16 95 L112 95 L112 101 Q112 104 108 104 L20 104 Q16 104 16 101 Z" fill="url(#plateEdge)" stroke="#1e293b" stroke-width="1.5" />
+  
+  <polygon points="34,74 44,74 30,95 21,95" fill="#ffffff" opacity="0.22" />
+  <line x1="22" y1="95" x2="106" y2="95" stroke="#7dd3fc" stroke-width="1.5" opacity="0.8" />
+
+  
+  <circle cx="64" cy="84" r="22" fill="url(#impactGlow)" />
+  <path d="M35 83 Q40 78 44 83 T53 83" fill="none" stroke="#c084fc" stroke-width="2.2" stroke-linecap="round" />
+  <path d="M72 79 Q76 74 79 68 T85 57" fill="none" stroke="#c084fc" stroke-width="2" stroke-linecap="round" opacity="0.85" />
+  <line x1="56" y1="81" x2="43" y2="67" stroke="#e879f9" stroke-width="1.8" stroke-linecap="round" opacity="0.8" />
+
+  
+  <path d="M22 20 Q29 24 27 31 T33 41" fill="none" stroke="#fde047" stroke-width="1.8" stroke-linecap="round" opacity="0.5" />
+  <path d="M36 16 Q42 21 40 28 T46 38" fill="none" stroke="#fde047" stroke-width="1.8" stroke-linecap="round" opacity="0.5" />
+  <line x1="36" y1="38" x2="60" y2="79" stroke="url(#photonRay)" stroke-width="4" stroke-linecap="round" />
+  
+  <path d="M39 44 Q48 42 46 51 T53 62 T59 73" fill="none" stroke="#fef08a" stroke-width="2.2" stroke-linecap="round" />
+  
+  <polygon points="64,84 52,77 61,71" fill="#facc15" stroke="#fef08a" stroke-width="1" />
+
+  
+  <circle cx="34" cy="34" r="14" fill="#facc15" opacity="0.25" />
+  <circle cx="34" cy="34" r="10.5" fill="url(#photonOrb)" stroke="#fef08a" stroke-width="1.2" />
+  <path d="M27 34 L30 30 L33 38 L36 30 L39 36 L41 34" fill="none" stroke="#fef9c3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+
+  
+  <line x1="65" y1="81" x2="74" y2="44" stroke="url(#beamGrad)" stroke-width="4.5" stroke-linecap="round" />
+  <circle cx="74" cy="43" r="5.5" fill="url(#electronOrb)" stroke="#bae6fd" stroke-width="1" />
+
+  
+  <line x1="67" y1="81" x2="98" y2="31" stroke="url(#beamGrad)" stroke-width="7" stroke-linecap="round" />
+  <circle cx="99" cy="30" r="8" fill="#38bdf8" opacity="0.3" />
+  <circle cx="99" cy="30" r="6.5" fill="url(#electronOrb)" stroke="#e0f2fe" stroke-width="1.2" />
+
+  
+  <line x1="69" y1="82" x2="105" y2="56" stroke="url(#beamGrad)" stroke-width="4.5" stroke-linecap="round" />
+  <circle cx="106" cy="55" r="5.5" fill="url(#electronOrb)" stroke="#bae6fd" stroke-width="1" />
+
+  
+  <path d="M84 22 L85.5 25.5 L89 27 L85.5 28.5 L84 32 L82.5 28.5 L79 27 L82.5 25.5 Z" fill="#7dd3fc" />
+  <line x1="104" y1="42" x2="110" y2="42" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" />
+</svg>
